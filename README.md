@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Oscar Ignacio Fonseca Cova
 
-<!--
-**NachoF13/NachoF13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | QA Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Data Analyst with experience in data analysis, dashboard creation, process optimization, and software quality assurance. I enjoy transforming data into actionable insights and building reliable, high-quality solutions.
+
+## 🛠️ Technical Skills
+
+* SQL
+* Power BI
+* Python
+* Excel
+* QA Testing
+* API Testing
+* Postman
+* Git
+* GitHub
+
+## 📂 Featured Projects
+
+* 📊 Marketing Dashboard
+* 🧪 Urban Routes QA
+* 📈 SQL Data Analysis
+* 🤖 Python Automation
+
+## 📫 Contact
+
+* Email: [oscarfonseca98@gmail.com](mailto:oscarfonseca98@gmail.com)
+* LinkedIn: https://www.linkedin.com/in/oscar-ignacio-fonseca-cova/
+* Portfolio: https://nachof13.github.io
+
+Thanks for visiting my profile!
